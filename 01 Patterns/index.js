@@ -1,0 +1,148 @@
+// first pattern
+{
+  let n = 5
+
+  for (i = 0; i < n; i++) {
+    let print = "";
+    for (j = 0; j < n; j++) {
+      print += ("* ")
+    }
+    console.log(print)
+  }
+}
+//Right_angle
+{
+  let n = 8
+  for (let i = 0; i < n; i++) {
+    let result = ""
+    for (let j = 0; j <= i; j++) {
+      result += "* "
+    }
+    console.log(result)
+  }
+}
+
+//pattern 3
+{
+  let n = 5
+  for (let i = 1; i <= n; i++) {
+    let result = ""
+    for (let j = 1; j <= i; j++) {
+      result += j
+    }
+    console.log(result);
+  }
+}
+//pattern 4
+{
+  let n = 5
+  for (let i = 1; i <= n; i++) {
+    let result = ""
+    for (let j = 1; j <= i; j++) {
+      result += i
+    }
+    console.log(result);
+  }
+}
+//pattern 5
+{
+  let n = 5
+  for (let i = 1; i <= n; i++) {
+    let result = ""
+    for (let j = 1; j <= n - i + 1; j++) {
+      result += "* "
+    }
+    console.log(result);
+  }
+}
+
+//pattern 6
+{
+  let n = 5
+  for (let i = 1; i < n; i++) {
+    let result = ""
+    for (let j = 1; j <= n - i + 1; j++) {
+      result += j
+    }
+    console.log(result);
+  }
+}
+//pattern 7 
+{
+  let n = 5
+  for (let i = 0; i < n; i++) {
+    let result = ""
+    for (let j = 0; j < n - i - 1; j++) {
+      result += " "
+    }
+    for (let j = 0; j < 2 * i + 1; j++) {
+      result += "*"
+    }
+    for (let j = 0; j < n - i - 1; j++) {
+      result += " "
+    }
+    console.log(result);
+  }
+}
+// pattern 8
+{
+  let n = 5
+  for (let i = 0; i <= n; i++) {
+    let result = ""
+    for (let j = 0; j < i; j++) {
+      result += " "
+    }
+    for (let j = 0; j < 2 * n - 2 * i - 1; j++) {
+      result += "*"
+    }
+    for (let j = 0; j < i; j++) {
+      result += " "
+    }
+    console.log(result);
+  }
+}
+
+//pattern 9
+{
+  let n = 5
+  for (let i = 0; i < n; i++) {
+    let result = ""
+    for (let j = 0; j < n - i - 1; j++) {
+      result += " "
+    }
+    for (let j = 0; j < 2 * i + 1; j++) {
+      result += "*"
+    }
+    for (let j = 0; j < n - i - 1; j++) {
+      result += " "
+    }
+    console.log(result);
+  }
+  for (let i = 0; i <= n; i++) {
+    let result = ""
+    for (let j = 0; j < i; j++) {
+      result += " "
+    }
+    for (let j = 0; j < 2 * n - 2 * i - 1; j++) {
+      result += "*"
+    }
+    for (let j = 0; j < i; j++) {
+      result += " "
+    }
+    console.log(result);
+  }
+}
+
+//pattern 10 
+{
+  let n = 5;
+  for (let i = 0; i < 2 * n - 1; i++) {
+    let star = i+1;
+    let res = ""
+    if (i >= n) { star = 2 * n - i-1 }
+    for (let j = 0; j < star; j++) {
+      res += "*"
+    }
+    console.log(res);
+  }
+}
