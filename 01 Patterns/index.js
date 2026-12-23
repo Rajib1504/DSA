@@ -137,11 +137,26 @@
 {
   let n = 5;
   for (let i = 0; i < 2 * n - 1; i++) {
-    let star = i+1;
+    let star = i + 1;
     let res = ""
-    if (i >= n) { star = 2 * n - i-1 }
+    if (i >= n) { star = 2 * n - i - 1 }
     for (let j = 0; j < star; j++) {
       res += "*"
+    }
+    console.log(res);
+  }
+}
+//pattern 11
+{
+  let n = 5
+  for (let i = 0; i < n; i++) {
+    let res = ''
+
+    for (let j = 0; j <= i; j++) {
+      if ((j + i) % 2 === 0) {
+        res += 1
+      }
+      else { res += 0 }
     }
     console.log(res);
   }
