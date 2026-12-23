@@ -161,3 +161,24 @@
     console.log(res);
   }
 }
+
+//patterns 12 
+{
+  let n = 4
+  for (let i = 0; i < n; i++) {
+    let res = ""
+    //number 
+    for (let j = 0; j <= i; j++) {
+      res += j + 1
+    }
+    //space
+    for (let j = 0; j < 2 * n - 2 * i - 2; j++) {
+      res += " "
+    }
+    // number
+    for (let j = i; j >= 0; j--) {
+      res += j + 1
+    }
+    console.log(res);
+  }
+}
