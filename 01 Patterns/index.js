@@ -182,3 +182,16 @@
     console.log(res);
   }
 }
+
+//pattern 13
+{
+  let n = 5
+  for (let i = 0; i < n; i++) {
+    let number = 1
+    res = ""
+    for (let j = 0; j <= i; j++) {
+      res += number + j
+    }
+    console.log(res);
+  }
+}
