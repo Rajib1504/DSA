@@ -248,3 +248,16 @@
     console.log(res);
   }
 }
+
+//pattern 18
+
+{
+  let n = 5;
+  for (let i = 0; i < n; i++) {
+    let res = ""
+    for (let j = 65 + n - i - 1; j <= 65 + n - 1; j++) {
+      res += String.fromCharCode(j)
+    }
+    console.log(res);
+  }
+}
