@@ -231,3 +231,20 @@
     console.log(res);
   }
 }
+//pattern 17
+{
+  let n = 5
+  for (let i = 0; i < n; i++) {
+    let res = "";
+    for (let j = 0; j < n - i - 1; j++) {
+      res += " "
+    }
+    for (let j = 65; j <= 65 + i; j++) {
+      res += String.fromCharCode(j)
+    }
+    for (let j = 65 + i - 1; j >= 65; j--) {
+      res += String.fromCharCode(j)
+    }
+    console.log(res);
+  }
+}
