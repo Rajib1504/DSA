@@ -213,10 +213,21 @@
   let n = 5;
   for (let i = 0; i < n; i++) {
     let res = " "
-    for (let ch = 65; ch <= 65 + n - i -1; ch++) {
+    for (let ch = 65; ch <= 65 + n - i - 1; ch++) {
       res += String.fromCharCode(ch)
     }
     console.log(res);
   }
 
+}
+//pattern 16 
+{
+  let n = 5;
+  for (let i = 0; i < n; i++) {
+    let res = " "
+    for (let j = 65; j <= 65 + i; j++) {
+      res += String.fromCharCode(65 + i)
+    }
+    console.log(res);
+  }
 }
