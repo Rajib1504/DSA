@@ -294,39 +294,54 @@
 //pattern 20
 {
   {
-  let n = 5;
-  let space = 2 * n - 2;
+    let n = 5;
+    let space = 2 * n - 2;
 
-  for (let i = 0; i < 2 * n - 1; i++) {
-    let res = "";
-    let start = i+1;//to match the idx 1
+    for (let i = 0; i < 2 * n - 1; i++) {
+      let res = "";
+      let start = i + 1;//to match the idx 1
 
-    if (i >= n) {
-      start = 2 * n - i - 1;
+      if (i >= n) {
+        start = 2 * n - i - 1;
+      }
+
+      // First Star
+      for (let j = 0; j < start; j++) {
+        res += "*";
+      }
+
+      // Space
+      for (let j = 0; j < space; j++) {
+        res += " ";
+      }
+
+      // Last Star
+      for (let j = 0; j < start; j++) {
+        res += "*";
+      }
+
+      if (i < n - 1) {
+        space -= 2;
+      } else {
+        space += 2;
+      }
+
+      console.log(res);
     }
-
-    // First Star
-    for (let j = 0; j < start; j++) {
-      res += "*";
-    }
-
-    // Space
-    for (let j = 0; j < space; j++) {
-      res += " ";
-    }
-
-    // Last Star
-    for (let j = 0; j < start; j++) {
-      res += "*";
-    }
-
-    if (i < n - 1) {
-      space -= 2;
-    } else {
-      space += 2;
-    }
-
-    console.log(res);
   }
 }
+//pattern21
+{
+  let n = 5;
+  for (let i = 0; i < n; i++) {
+    let res = "";
+    for (let j = 0; j < n; j++) {
+      if (i === 0 || i === n - 1 || j === 0 || j === n - 1) {
+        res += "*"
+      } else {
+        res += " "
+      }
+    }
+    console.log(res);
+  }
 }
