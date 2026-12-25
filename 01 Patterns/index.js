@@ -291,3 +291,42 @@
     console.log(res);
   }
 }
+//pattern 20
+{
+  {
+  let n = 5;
+  let space = 2 * n - 2;
+
+  for (let i = 0; i < 2 * n - 1; i++) {
+    let res = "";
+    let start = i+1;//to match the idx 1
+
+    if (i >= n) {
+      start = 2 * n - i - 1;
+    }
+
+    // First Star
+    for (let j = 0; j < start; j++) {
+      res += "*";
+    }
+
+    // Space
+    for (let j = 0; j < space; j++) {
+      res += " ";
+    }
+
+    // Last Star
+    for (let j = 0; j < start; j++) {
+      res += "*";
+    }
+
+    if (i < n - 1) {
+      space -= 2;
+    } else {
+      space += 2;
+    }
+
+    console.log(res);
+  }
+}
+}
