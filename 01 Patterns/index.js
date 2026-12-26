@@ -345,3 +345,21 @@
     console.log(res);
   }
 }
+
+//pattern 22
+{
+  let n = 4
+  for (let i = 0; i < 2 * n - 1; i++) {
+    let res = ""
+    for (let j = 0; j < 2 * n - 1; j++) {
+      let lastidx = 2 * n - 2 //2*4 =8 then for get the last idx we use n-1 so 8-1= 7 and we are using 0 base indexing so -1 aro hoby ty 7-1 =6
+      let top = i;
+      let left = j;
+      let right = lastidx - j // right side e toh j e move kor6y 
+      let bottom = lastidx - i // karon bottom side r up side er index toh i 
+      let min = Math.min(top, left, right, bottom)
+      res += n - min
+    }
+    console.log(res);
+  }
+}
